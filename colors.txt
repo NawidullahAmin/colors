@@ -3,6 +3,5 @@ Colors:
     2- Blue
     3- Red
     4- Yellow
-  
     5- Cyan
     6- Tomato
