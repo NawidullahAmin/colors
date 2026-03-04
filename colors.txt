@@ -1,7 +1,10 @@
 Colors:
     1- Green
-    2- Blue
     3- Red
     4- Yellow
     5- Cyan
     6- Tomato
+    7- Potato
+    8- Carot
+    9- Glass
+    10- Rabbit
